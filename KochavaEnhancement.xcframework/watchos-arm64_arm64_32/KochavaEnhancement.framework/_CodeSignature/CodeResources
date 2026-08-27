@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dMqNS8HeQA/FGJoH1tArEe5UEWo=
+		U+FVwRG5hxZMjA2X0E3H7B7C3jo=
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		qpOKkgWkt5+HS46cZrF4IM9aAVo=
+		vIhRTVIZCcNtpoH03ElQRVSASHk=
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		qpOKkgWkt5+HS46cZrF4IM9aAVo=
+		vIhRTVIZCcNtpoH03ElQRVSASHk=
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -85,11 +85,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qpOKkgWkt5+HS46cZrF4IM9aAVo=
+			vIhRTVIZCcNtpoH03ElQRVSASHk=
 			</data>
 			<key>hash2</key>
 			<data>
-			XR2uUBtNyh/N14U09mAGZRVRns11ydDY7WNlYOrLtbw=
+			5Y6EED3839UjnonPk90CVdIMmCsq7C92F5bss9I874g=
 			</data>
 		</dict>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
@@ -129,11 +129,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qpOKkgWkt5+HS46cZrF4IM9aAVo=
+			vIhRTVIZCcNtpoH03ElQRVSASHk=
 			</data>
 			<key>hash2</key>
 			<data>
-			XR2uUBtNyh/N14U09mAGZRVRns11ydDY7WNlYOrLtbw=
+			5Y6EED3839UjnonPk90CVdIMmCsq7C92F5bss9I874g=
 			</data>
 		</dict>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
