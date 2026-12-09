@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		YF4jCB7ZKF1tY5ZcpFlHGZMpvBk=
+		rc43l9T2a22CF5Ap+kPHNqPTmKw=
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64-apple-xros-simulator.abi.json</key>
 		<data>
-		DugWEUJT9T5VtFQosxgFh2y+SAY=
+		i86yo/Our6qoXpfkv9KVbSDd+WM=
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64-apple-xros-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/x86_64-apple-xros-simulator.abi.json</key>
 		<data>
-		DugWEUJT9T5VtFQosxgFh2y+SAY=
+		i86yo/Our6qoXpfkv9KVbSDd+WM=
 		</data>
 		<key>Modules/KochavaEnhancement.swiftmodule/x86_64-apple-xros-simulator.private.swiftinterface</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yo4nkHydei9FAkDGc7pfiZTn3w1ifisrRVlcVG2xZg0=
+			xFCEErBeVeG+U9yaVKCkFwy7Dzi/K4mIQ3rQBx920/c=
 			</data>
 		</dict>
 		<key>Modules/KochavaEnhancement.swiftmodule/arm64-apple-xros-simulator.private.swiftinterface</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Yo4nkHydei9FAkDGc7pfiZTn3w1ifisrRVlcVG2xZg0=
+			xFCEErBeVeG+U9yaVKCkFwy7Dzi/K4mIQ3rQBx920/c=
 			</data>
 		</dict>
 		<key>Modules/KochavaEnhancement.swiftmodule/x86_64-apple-xros-simulator.private.swiftinterface</key>
